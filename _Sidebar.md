@@ -15,7 +15,7 @@
 * [Gameplay](https://github.com/island-rush/K2/wiki/gameplay)
   * [Overall](https://github.com/island-rush/K2/wiki/Gameplay#overall-gameplay)
   * [Phases](https://github.com/island-rush/K2/wiki/Gameplay#phases)
-    * [News Alerts](https://github.com/island-rush/K2/wiki/Gameplay#news-alerts)
+    * [News Alert](https://github.com/island-rush/K2/wiki/Gameplay#news-alert)
     * [Buy Reinforcements](https://github.com/island-rush/K2/wiki/Gameplay#buy-reinforcements)
     * [Combat](https://github.com/island-rush/K2/wiki/Gameplay#combat)
     * [Fortify](https://github.com/island-rush/K2/wiki/Gameplay#fortify)
