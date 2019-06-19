@@ -6,7 +6,11 @@
 * [Scenario](https://github.com/island-rush/K2/wiki/Scenario)
   * [Background](https://github.com/island-rush/K2/wiki/Scenario#background)
   * [Objective](https://github.com/island-rush/K2/wiki/Scenario#objective)
-* Map
+* Website (could include somewhere else?)...
+  * Logging in
+  * Troubleshooting
+* Gameboard
+  * Parts of the board (with images)
   * Legend (symbols)
   * List of islands / what's on them
 * Turns
