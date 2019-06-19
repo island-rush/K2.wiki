@@ -3,7 +3,9 @@
 
 ***
 
-[Scenario](https://github.com/island-rush/K2/wiki/Scenario)
+* [Scenario](https://github.com/island-rush/K2/wiki/Scenario)
+  * [Background](https://github.com/island-rush/K2/wiki/Scenario#background)
+  * [Objective](https://github.com/island-rush/K2/wiki/Scenario#objective)
 * Map
   * Legend (symbols)
   * List of islands / what's on them
