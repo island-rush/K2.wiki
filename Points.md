@@ -1,1 +1,0 @@
-There are reinforcement points and hybrid points.
