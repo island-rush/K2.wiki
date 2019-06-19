@@ -13,15 +13,15 @@
   * Legend (symbols)
   * List of islands / what's on them
 * [Gameplay](https://github.com/island-rush/K2/wiki/gameplay)
-  * Overall
-  * Phases
-    * News Alerts
-    * Buy Reinforcements
-    * Combat
-    * Fortify
-    * Place Reinforcements
-    * Hybrid Warfare
-    * Round Recap
+  * [Overall](https://github.com/island-rush/K2/wiki/Gameplay#overall-gameplay)
+  * [Phases](https://github.com/island-rush/K2/wiki/Gameplay#phases)
+    * [News Alerts](https://github.com/island-rush/K2/wiki/Gameplay#news-alerts)
+    * [Buy Reinforcements](https://github.com/island-rush/K2/wiki/Gameplay#buy-reinforcements)
+    * [Combat](https://github.com/island-rush/K2/wiki/Gameplay#combat)
+    * [Fortify](https://github.com/island-rush/K2/wiki/Gameplay#fortify)
+    * [Place Reinforcements](https://github.com/island-rush/K2/wiki/Gameplay#place-reinforcements)
+    * [Hybrid Warfare](https://github.com/island-rush/K2/wiki/Gameplay#hybrid-warfare)
+    * [Round Recap](https://github.com/island-rush/K2/wiki/Gameplay#round-recap)
 * [Units](https://github.com/island-rush/K2/wiki/units)
   * Transport
   * Submarine
