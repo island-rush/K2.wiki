@@ -1,3 +1,4 @@
+# [Island Rush](https://github.com/island-rush/K2/wiki)
 * [Scenario](https://github.com/island-rush/K2/wiki/Scenario)
   * [Background](https://github.com/island-rush/K2/wiki/Scenario#background)
   * [Objective](https://github.com/island-rush/K2/wiki/Scenario#objective)
