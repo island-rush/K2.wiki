@@ -16,7 +16,7 @@
     * Map (include islands & popups & mechanics)
   * Legend (symbols)
   * List of islands / what's on them
-* Turns
+* Gameplay
   * Phases
     * News Alerts
     * Buy Reinforcements
@@ -30,6 +30,3 @@
     * Hybrid Warfare
     * Round Recap
 * Units
-* Points
-  * Reinforcement Points
-  * Hybrid Points
