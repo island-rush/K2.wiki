@@ -3,7 +3,7 @@
 
 ***
 
-* Scenario
+* [Scenario](https://github.com/island-rush/K2/wiki/Scenario)
   * Objectives
   * Teams?
   * Game Setup
