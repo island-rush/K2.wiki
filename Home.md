@@ -1,12 +1,9 @@
-# Welcome to the K2 wiki!
+# Welcome to the Island Rush (Version 2.5) wiki!
 ## This page is currently under construction and below is a list of pages/topics to cover.
 
 ***
 
 [Scenario](https://github.com/island-rush/K2/wiki/Scenario)
-  * Objectives
-  * Teams?
-  * Game Setup
 * Map
   * Legend (symbols)
   * List of islands / what's on them
