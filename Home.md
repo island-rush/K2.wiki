@@ -11,6 +11,9 @@
   * Troubleshooting
 * Gameboard
   * Parts of the board (with images)
+    * Sidebar
+    * Bottom bar
+    * Map (include islands & popups & mechanics)
   * Legend (symbols)
   * List of islands / what's on them
 * Turns
