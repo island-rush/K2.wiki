@@ -1,1 +1,0 @@
-This page has information on rpoints and hpoints.
