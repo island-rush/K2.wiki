@@ -2,12 +2,12 @@
 
 # Island Rush Gameboard
 * This web-page serves as the tool for interacting with the game. It has several key components.
-  * Main Map
-  * Side Bar
+  * [Main Map](https://github.com/island-rush/K2/wiki/Gameboard#main-map)
+  * [Side Bar](https://github.com/island-rush/K2/wiki/Gameboard#side-bar)
     * Reinforcement Shop
     * Inventory
     * Game Info
-  * Bottom Bar
+  * [Bottom Bar](https://github.com/island-rush/K2/wiki/Gameboard#bottom-bar)
     * Action Button
     * User Feedback
     * Next Phase Button
