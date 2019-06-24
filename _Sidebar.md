@@ -20,19 +20,19 @@
     * [Hybrid Warfare](https://github.com/island-rush/K2/wiki/Gameplay#hybrid-warfare)
     * [Round Recap](https://github.com/island-rush/K2/wiki/Gameplay#round-recap)
 * [Units](https://github.com/island-rush/K2/wiki/units)
-  * Transport
-  * Submarine
-  * Destroyer
-  * Aircraft Carrier
-  * Army Company
-  * Artillery Battery
-  * Tank Platoon
-  * Marine Platoon
-  * Marine Convoy
-  * Attack Helicopter
-  * Sam
-  * Fighter Squadron
-  * Bomber Squadron
-  * Stealth Bomber Squadron
-  * Tanker
-  * Land Based Sea Missile
+  * [Transport](https://github.com/island-rush/K2/wiki/Units#transport)
+  * [Submarine](https://github.com/island-rush/K2/wiki/Units#submarine)
+  * [Destroyer](https://github.com/island-rush/K2/wiki/Units#destroyer)
+  * [Aircraft Carrier](https://github.com/island-rush/K2/wiki/Units#aircraft-carrier)
+  * [Army Company](https://github.com/island-rush/K2/wiki/Units#army-company)
+  * [Artillery Battery](https://github.com/island-rush/K2/wiki/Units#artillery-battery)
+  * [Tank Platoon](https://github.com/island-rush/K2/wiki/Units#tank-platoon)
+  * [Marine Platoon](https://github.com/island-rush/K2/wiki/Units#marine-platoon)
+  * [Marine Convoy](https://github.com/island-rush/K2/wiki/Units#marine-convoy)
+  * [Attack Helicopter](https://github.com/island-rush/K2/wiki/Units#attack-helicopter)
+  * [SAM](https://github.com/island-rush/K2/wiki/Units#sam)
+  * [Fighter Squadron](https://github.com/island-rush/K2/wiki/Units#fighter-squadron)
+  * [Bomber Squadron](https://github.com/island-rush/K2/wiki/Units#bomber-squadron)
+  * [Stealth Bomber Squadron](https://github.com/island-rush/K2/wiki/Units#stealth-bomber-squadron)
+  * [Tanker](https://github.com/island-rush/K2/wiki/Units#tanker)
+  * [Land Based Sea Missile](https://github.com/island-rush/K2/wiki/Units#land-based-sea-missile)
