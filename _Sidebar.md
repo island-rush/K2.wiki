@@ -4,7 +4,7 @@
   * [Objective](https://github.com/island-rush/K2/wiki/Scenario#objective)
 * [Website](https://github.com/island-rush/K2/wiki/website)
   * Logging in
-  * Troubleshooting
+  * [Troubleshooting](https://github.com/island-rush/K2/wiki/Website#troubleshooting)
 * [Gameboard](https://github.com/island-rush/K2/wiki/gameboard)
   * Parts of the board (with images)
     * Sidebar
