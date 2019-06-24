@@ -12,6 +12,7 @@
 * If you are a commander, please select your corresponding option in the bottom section.
   * Note: Only 1 commander can be logged in at 1 time, remember to Log Out when completed for the day.
   * All log in attempts are recorded by the server.
+  * If you did not log out, the game must be deactivated by the admin/teacher to reset.
 
 ## Admin Login
 
