@@ -4,6 +4,7 @@
 
 * This page is used for both players and admins to log into the game.
 * This page also has an option to see a list of troubleshooting techniques. 
+* The last available page to view shows the list of creators. (need to add...)
 
 ## Logging in.
 
