@@ -3,7 +3,7 @@
   * [Background](https://github.com/island-rush/K2/wiki/Scenario#background)
   * [Objective](https://github.com/island-rush/K2/wiki/Scenario#objective)
 * [Website](https://github.com/island-rush/K2/wiki/website)
-  * Logging in
+  * [Logging In](https://github.com/island-rush/K2/wiki/Website#logging-in)
   * [Troubleshooting](https://github.com/island-rush/K2/wiki/Website#troubleshooting)
 * [Gameboard](https://github.com/island-rush/K2/wiki/gameboard)
   * Parts of the board (with images)
