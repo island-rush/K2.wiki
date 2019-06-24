@@ -12,10 +12,20 @@
   * Note: Only 1 commander can be logged in at 1 time, remember to Log Out when completed for the day.
   * All log in attempts are recorded by the server.
 
+## Admin Login
+
+* Admins will be given comprehensive instructions on how to facilitate the game prior to the game starting.
+  * Course director should coordinate this, to include setting up these accounts / passwords.
+  * Most Admin control is simply activating/deactivating the game each day.
 
 
 
-Admin page (hidden from main wiki? Is this possible?)
+## Troubleshooting
+
+
+
+
+
 
 Troubleshooting page.
 
