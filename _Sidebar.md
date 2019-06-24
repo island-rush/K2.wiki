@@ -6,9 +6,9 @@
   * [Logging In](https://github.com/island-rush/K2/wiki/Website#logging-in)
   * [Troubleshooting](https://github.com/island-rush/K2/wiki/Website#troubleshooting)
 * [Gameboard](https://github.com/island-rush/K2/wiki/gameboard)
-  * First Thing
-  * Second Thing
-  * Third Thing
+  * [Main Map](https://github.com/island-rush/K2/wiki/Gameboard#main-map)
+  * [Side Bar](https://github.com/island-rush/K2/wiki/Gameboard#side-bar)
+  * [Bottom Bar](https://github.com/island-rush/K2/wiki/Gameboard#bottom-bar)
 * [Gameplay](https://github.com/island-rush/K2/wiki/gameplay)
   * [Overall](https://github.com/island-rush/K2/wiki/Gameplay#overall-gameplay)
   * [Phases](https://github.com/island-rush/K2/wiki/Gameplay#phases)
