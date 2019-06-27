@@ -1,7 +1,5 @@
-# Overall
-* Each pieces has x,y,z. 
-* Moves
-* Cost
+# Piece Mechanics
+* Each pieces has x,y,z.
 * Attack Matrix
 * Dragging and Dropping
 * Reasons behind how these were made (teacher input / experts...why a helicopter by itself can't capture?)
@@ -19,45 +17,50 @@
     * Up to 3 units of either Army Company or Marine Platoon.
     * 1 unit of either Army Company/Marine Platoon alongside 1 machine unit.
       * Machine Units: Artillery Battery, Tank Platoon, Marine Convoy, Attack Helicopter, SAM
-* Restrictions: This piece can only be placed or moved onto water tiles.
+* Restrictions:
+  * This piece can only be placed or moved onto water tiles.
+  * This piece becomes blockaded by enemy Destroyers and Aircraft Carriers.
 
 ## Submarine
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/submarine.png" alt="Submarine" height="170" width="170">
 
 ***
 
-* Cost: ?
-* Moves: ?
-* Description: ?
-* Restrictions: ?
+* Cost: 8
+* Moves: 2
+* Description: N/A
+* Restrictions:
+  * This piece becomes blockaded by enemy Submarines.
 
 ## Destroyer
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/destroyer.png" alt="Destroyer" height="170" width="170">
 
 ***
 
-* Cost: ?
-* Moves: ?
-* Description: ?
-* Restrictions: ?
+* Cost: 10
+* Moves: 2
+* Description: N/A
+* Restrictions:
+  * This piece becomes blockaded by enemy Destroyers and Aircraft Carriers.
 
 ## Aircraft Carrier
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/aircraftCarrier.png" alt="Aircraft Carrier" height="170" width="170">
 
 ***
 
-* Cost: ?
-* Moves: ?
-* Description: ?
-* Restrictions: ?
+* Cost: 15
+* Moves: 2
+* Description: This piece can hold 0-2 Fighter Squadrons. Click to open the piece to see its contents. A white rectangle should appear on top. This piece, similar to Islands and Transports, can also be opened and closed by dragging and holding another piece over it momentarily. 
+* Restrictions:
+  * This piece becomes blockaded by enemy Destroyers and Aircraft Carriers.
 
 ## Army Company
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/soldier.png" alt="Army Company" height="170" width="170">
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 4
+* Moves: 1
 * Description: ?
 * Restrictions: ?
 
@@ -66,8 +69,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 5
+* Moves: 1
 * Description: ?
 * Restrictions: ?
 
@@ -76,8 +79,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 6
+* Moves: 1
 * Description: ?
 * Restrictions: ?
 
@@ -86,8 +89,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 5
+* Moves: 1
 * Description: ?
 * Restrictions: ?
 
@@ -96,8 +99,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 8
+* Moves: 2
 * Description: ?
 * Restrictions: ?
 
@@ -106,8 +109,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 7
+* Moves: 3
 * Description: ?
 * Restrictions: ?
 
@@ -116,8 +119,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 8
+* Moves: 1
 * Description: ?
 * Restrictions: ?
 
@@ -126,8 +129,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 12
+* Moves: 4
 * Description: ?
 * Restrictions: ?
 
@@ -136,8 +139,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 12
+* Moves: 6
 * Description: ?
 * Restrictions: ?
 
@@ -146,8 +149,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 15
+* Moves: 5
 * Description: ?
 * Restrictions: ?
 
@@ -156,8 +159,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 11
+* Moves: 5
 * Description: ?
 * Restrictions: ?
 
@@ -166,8 +169,8 @@
 
 ***
 
-* Cost: ?
-* Moves: ?
+* Cost: 10
+* Moves: N/A
 * Description: ?
 * Restrictions: ?
 
