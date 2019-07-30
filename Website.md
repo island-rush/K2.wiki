@@ -1,6 +1,6 @@
 ![Website Image](https://github.com/island-rush/Images/blob/master/K2/WebsiteHomepage.PNG)
 
-# This is the landing page for island-rush.com
+# This is the landing page for the Island Rush Website.
 
 * This page is used for both players and admins to log into the game.
 * This page also has an option to see a list of troubleshooting techniques. 
