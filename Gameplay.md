@@ -1,28 +1,26 @@
 # Overall Gameplay
-Gameplay is made of alternating turns. Each turn has 7 phases. The first team to go is the red team (or blue team). This is how you go from phase to phase?
+Gameplay is made of alternating turns. Each turn has 7 phases. The first team to go is the blue team.
 
 ## Phases
 
-This is info on the phases. There are 7 of them. The current phase is indicated on the left sidebar here (show image or arrow pointing to something)
+When each phase is done, click the next phase button.
 
 ### News Alert
 
 Teams will start the first phase of their turn, and they will receive a “News Alert” to start the turn.  News Alerts will occur at the beginning of each team’s turn every turn. Some news alerts will have minimal effect on the game, while others may alter circumstances significantly.
 
-Show image of news alert and examples of effects on gameplay?
-
 ### Buy Reinforcements
 
-Each team has the option to call for reinforcements from their home nation. In this phase a team will use available reinforcement points to purchase units, which the will gain at the start of this phase depending on how many and which islands they hold. These available units will be indicated by their presence in the “shop/inventory.” Teams may spend all, some, or none of their points when calling in reinforcements. Points carry over between turns. Teams are not allowed to incur debt or spend more points than they have for that turn. Drag troops from the inventory to the “Trash” to refund the points.  Hover your mouse over a unit to see its price and moves. The team will be given 5 minutes to start their turn and purchase units. After 5 minutes, the combat phase begins.
+Each team has the option to call for reinforcements from their home nation. In this phase a team will use available reinforcement points to purchase units, which they will gain at the start of this phase depending on how many and which islands they hold. Teams may spend all, some, or none of their points when calling in reinforcements. Points carry over between turns. Teams are not allowed to incur debt or spend more points than they have for that turn. Drag troops from the inventory to the “Trash” to refund the points. Hover your mouse over a unit to see its price and moves. The team will be given 5 minutes to start their turn and purchase units. After 5 minutes, the combat phase should begin.
 
 ### Combat
 
-This phase encompasses all offensive operations for that team’s turn.This phase includes land, sea, and air combat. In order to execute an attack, the aggressor team must must move the forces they are using to conduct the attack adjacent or in the contested zone.  Once all desired pieces are in position in or around the zone that is being attacked, Click the “Select Battle” button. (Reminder: aircraft must take off of Carriers to participate in battle.) Then select the zone and it will highlight yellow. Once the zone that you want to attack is selected, click the “Select pieces” button. Then click on the pieces you want to use in the battle. Once all desired attackers are selected, Click the “Start Battle” button. The Battle Zone will popup and the battle will begin. 
+This phase encompasses all offensive operations for that team’s turn. This phase includes land, sea, and air combat. In order to execute an attack, the aggressor team must must move the forces they are using to conduct the attack adjacent or in the contested zone.  Once all desired pieces are in position in or around the zone that is being attacked, Click the “Select Battle” button. (Reminder: aircraft must take off of Carriers to participate in battle, as well as be in the attacked zone.) Then select the zone and it will highlight yellow. Once the zone that you want to attack is selected, click the “Select pieces” button. Then click on the pieces you want to use in the battle. Once all desired attackers are selected, Click the “Start Battle” button. The Battle Zone will popup and the battle will begin. 
 Note: Destroyers in the sea zones next to an island can be selected for a land battle to Bombard enemy land units. Destroyers can only bombard one enemy unit in that battle, then they will fall back, using their attack for that turn. If an enemy unit is hit by bombardment, they do not get a defense bonus.
 Rounds of Combat: Combat consists of a number of rounds, where the attacker uses all of their units, then the defender uses all of their units to fight back in a counter attack. After this whole sequence, the attacker can choose to continue another round of battle, or retreat.
 
 Movement: Units may be moved up, down, left, right, or in any of the four diagonal directions.  The most basic explanation is that moving into a different zone or territory counts as one movement. In this way, each movement from one grid space to the next counts as a move, and each movement from one section of an island to another counts as one movement.  You can only drag pieces on the board one zone at a time.
-Moving onto a transport or off of a transport counts as one movement each. You cannot move surface ships into a sea zone that is occupied by enemy ships.
+Moving onto a transport or off of a transport counts as one movement each. You cannot move surface ships into a sea zone that is occupied by enemy ships. Nor can you move a sub into the same zone as an enemy sub.
 
 Battle Zone:  The battle zone is where all combat occurs.  When a battle starts,(described above) all defending units in the space where combat is involved and selected attacking units will be moved into the corresponding “unused unit” sections of the battle zone.  To attack a unit, click both units to move them into the center of the battle zone. Once a unit has attacked, it is then moved into the “used unit” section. The attacker, no matter the team, is on the right side of the Battle Zone.
 Hit Determination: Once the units are selected to attack or defend, the units will appear in their respective areas in the center of the battle zone.  When you click the “Attack!” button, the attacking unit has a chance to destroy the defending unit, based on the Attack Matrix. If the attacker misses, it is moved to the “Used” section for the rest of this round of battle. If the attacker hits, the defending unit rolls a defense bonus, where the defender can either survive the attack or destroy the attacker with it, based on its capability to strike back. The attack value is the minimum value that the attacking unit must secure in order to score a hit. Any lower value is considered a miss.  Attack values can be found on the “Attack Matrix” chart, with values determined by both the attacking and defending units. 
