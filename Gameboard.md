@@ -51,6 +51,10 @@
 
 ## Bottom Bar
 ### Action Button
-* This button can be pressed during 
+* This button can be pressed during Combat phase to start a battle between pieces.
+* This can also be pressed during Hybrid Warfare phase to open the Hybrid Warfare menu.
 ### User Feedback
+* This is a text only feedback about each action that is taken by the user.
+  * It will often display error messages when actions are mistakenly taken at wrong phases.
 ### Next Phase Button
+* Click this button to end the phase. A popup will appear to confirm.
