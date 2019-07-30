@@ -69,9 +69,3 @@ Humanitarian Aid - 3 points: When a News Alert notifies a team about a natural d
 ### Round Recap
 
 This phase has no real gameplay involved. It is used to take screenshots of the map, and to take notes of current status of the game.
-
-## Other Info
-
-Maybe info on overall controls via the browser.
-Maybe info on troubleshooting information with controls? (or link to the troubleshoot page)?
-Have a troubleshoot page probably.
