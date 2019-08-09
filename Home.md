@@ -1,4 +1,4 @@
-# Welcome to the Island Rush (Version 2.5) wiki!
+# Island Rush V2 wiki!
 
 ## Reference the wiki-sidebar for more information on each topic.
 
