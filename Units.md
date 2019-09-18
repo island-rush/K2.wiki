@@ -23,7 +23,6 @@
     * 1 unit of either Army Company/Marine Platoon alongside 1 machine unit.
       * Machine Units: Artillery Battery, Tank Platoon, Marine Convoy, Attack Helicopter, SAM
 * Restrictions:
-  * This piece can only be placed or moved onto water tiles.
   * This piece becomes blockaded by enemy Destroyers and Aircraft Carriers.
 * Can Capture Flags: NO
 * Terrain Type: Water
@@ -62,8 +61,8 @@
 ***
 
 * Cost: **4** - - - - Moves: **1** - - - - Terrain: **Land** - - - - FlagCapture: **True**
-* Description: Can capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Artillery Battery
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/artillery.png" alt="Artillery Battery" height="170" width="170">
@@ -71,8 +70,8 @@
 ***
 
 * Cost: **5** - - - - Moves: **1** - - - - Terrain: **Land** - - - - FlagCapture: **True**
-* Description: Can capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Tank Platoon
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/tank.png" alt="Tank Platoon" height="170" width="170">
@@ -80,8 +79,8 @@
 ***
 
 * Cost: **6** - - - - Moves: **1** - - - - Terrain: **Land** - - - - FlagCapture: **True**
-* Description: Can capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Marine Platoon
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/marine.png" alt="Marine Platoon" height="170" width="170">
@@ -89,8 +88,8 @@
 ***
 
 * Cost: **5** - - - - Moves: **1** - - - - Terrain: **Land** - - - - FlagCapture: **True**
-* Description: Can capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Marine Convoy
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/lav.png" alt="Marine Convoy" height="170" width="170">
@@ -98,8 +97,8 @@
 ***
 
 * Cost: **8** - - - - Moves: **2** - - - - Terrain: **Land** - - - - FlagCapture: **True**
-* Description: Can capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Attack Helicopter
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/attackHeli.png" alt="Attack Helicopter" height="170" width="170">
@@ -107,8 +106,8 @@
 ***
 
 * Cost: **7** - - - - Moves: **3** - - - - Terrain: **All** - - - - FlagCapture: **False**
-* Description: Can NOT capture.
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## SAM
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/sam.png" alt="SAM" height="170" width="170">
@@ -116,8 +115,8 @@
 ***
 
 * Cost: **8** - - - - Moves: **1** - - - - Terrain: **Land** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Fighter Squadron
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/fighter.png" alt="Fighter Squadron" height="170" width="170">
@@ -125,8 +124,8 @@
 ***
 
 * Cost: **12** - - - - Moves: **4** - - - - Terrain: **All** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Bomber Squadron
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/bomber.png" alt="Bomber Squadron" height="170" width="170">
@@ -134,8 +133,8 @@
 ***
 
 * Cost: **12** - - - - Moves: **6** - - - - Terrain: **All** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Stealth Bomber Squadron
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/stealthBomber.png" alt="Stealth Bomber Squadron" height="170" width="170">
@@ -143,8 +142,8 @@
 ***
 
 * Cost: **15** - - - - Moves: **5** - - - - Terrain: **All** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Tanker
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/tanker.png" alt="Tanker" height="170" width="170">
@@ -152,8 +151,8 @@
 ***
 
 * Cost: **11** - - - - Moves: **5** - - - - Terrain: **All** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 ## Land Based Sea Missile
 <img src="https://github.com/island-rush/K2/raw/master/frontend/images/unitImages/missile.png" alt="Land Based Sea Missile" height="170" width="170">
@@ -161,7 +160,7 @@
 ***
 
 * Cost: **10** - - - - Moves: **N/A** - - - - Terrain: **MISSILE POSITION** - - - - FlagCapture: **False**
-* Description: ?
-* Restrictions: ?
+* Description: 
+* Restrictions: 
 
 # Other info (bugs, quirks)
